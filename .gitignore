@@ -1,0 +1,24 @@
+# Large image files (optional - uncomment if you want to track in Git LFS)
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+# *.webp
+
+# Thumbnails
+*_thumb.*
+*_thumbnail.*
+
+# Generated galleries
+index.html
+prompts.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
